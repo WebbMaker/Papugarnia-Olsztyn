@@ -1,0 +1,6 @@
+{
+  "name": "Papugarnia Olsztyn",
+  "description": "Profesjonalna i luksusowa strona landing page dla Papugarni w Olsztynie, odzwierciedlająca surowy minimalizm i asymetrię inspirowaną stylem Louis Ansy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
